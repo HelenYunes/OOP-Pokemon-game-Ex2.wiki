@@ -9,5 +9,5 @@ Each level the player has different number of agents which the player can contro
 ## How to control the agents?
 The agents are controlled by java code which is executed when the game starts and should run automatically without any further user input. The player has to come up with the best algorithm for the task of getting maximum points in each scenario.
 
-This is how the user interface looks like:
-![game_menu](https://i.ibb.co/mTZ8hTv/Whats-App-Image-2020-12-19-at-12-47-17.jpg)
+This is our grade table:
+![grade_table](blob:https://imgur.com/1e55225b-5c57-492d-ae72-87bbf68f1c17)

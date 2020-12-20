@@ -10,4 +10,4 @@ Each level the player has different number of agents which the player can contro
 The agents are controlled by java code which is executed when the game starts and should run automatically without any further user input. The player has to come up with the best algorithm for the task of getting maximum points in each scenario.
 
 This is our grade table:
-![grade_table](blob:https://imgur.com/1e55225b-5c57-492d-ae72-87bbf68f1c17)
+![grade_table](https://i.imgur.com/eTxWAeF.jpg)

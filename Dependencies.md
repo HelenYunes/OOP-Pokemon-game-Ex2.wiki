@@ -29,16 +29,16 @@ In order to build the graph form the JSON provided from the game server's API we
 ## Game Client
 
 * Package GameClient
-> **Main**
+> **Ex2**
 >> This is the main class which the main method is located in. This class also contains the main algorithm to determine which Pokemons are to be caught(and when) and by which agent. 
 
 > **Arena**
 >> This class represents a multi Agents Arena which move on a graph and catches Pokemons.
 
-> **CL_Agent**
+> **Agent**
 >> This class represents an Agent on the graph inside the Arena.
 
-> **CL_Pokemon**
+> **Pokemon**
 >> This class represents a Pokemon on the graph inside the Arena.
 
 > **GUI**

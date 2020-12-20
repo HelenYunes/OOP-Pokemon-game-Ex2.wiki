@@ -1,0 +1,4 @@
+- [Home](https://github.com/HelenYunes/OOP-Pokemon-game-Ex2/wiki)
+- [Data Structure](https://github.com/HelenYunes/OOP-Pokemon-game-Ex2/wiki/Data-Structure)
+- [Dependencies](https://github.com/HelenYunes/OOP-Pokemon-game-Ex2/wiki/Dependencies)
+- [How to Use?](https://github.com/HelenYunes/OOP-Pokemon-game-Ex2/wiki/How-to-Use%3F)
